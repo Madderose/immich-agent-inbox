@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 560" width="1020" height="560">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#d97706"/>
+    </marker>
+    <filter id="card-shadow" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="0" y="0" width="1020" height="560" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Title bar -->
+  <text x="24" y="34" fill="#0f172a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700">Immich Agent Inbox Architecture (SKILL.md + Least-Privilege API)</text>
+  <text x="24" y="52" fill="#475569" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5">Phone photos to AI coding agent in &lt;500 ms — zero MCP daemon, zero library-delete risk, automatic per-project sorting</text>
+
+  <!-- Zone 1: HUMAN & MOBILE CAPTURE -->
+  <rect x="20" y="68" width="278" height="446" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="34" y="90" fill="#475569" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.4">HUMAN &amp; MOBILE (you@example.com)</text>
+
+  <rect x="32" y="106" width="254" height="104" rx="7" fill="#ffffff" stroke="#0284c7" stroke-width="1.4" filter="url(#card-shadow)"/>
+  <text x="159" y="129" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Phone Camera &amp; Immich App</text>
+  <text x="159" y="150" text-anchor="middle" fill="#0369a1" font-family="Consolas, monospace" font-size="9.8">Snaps part label, receipt, sketch</text>
+  <text x="159" y="170" text-anchor="middle" fill="#475569" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.2">Adds photo to shared Agent INBOX</text>
+  <text x="159" y="191" text-anchor="middle" fill="#64748b" font-family="Consolas, monospace" font-size="9.5">Original stays in main library</text>
+
+  <rect x="32" y="222" width="254" height="114" rx="7" fill="#ffffff" stroke="#16a34a" stroke-width="1.4" filter="url(#card-shadow)"/>
+  <text x="159" y="246" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Shared Role: Editor</text>
+  <text x="159" y="268" text-anchor="middle" fill="#15803d" font-family="Consolas, monospace" font-size="9.8" font-weight="600">Editor on Agent INBOX &amp; Projects</text>
+  <text x="159" y="290" text-anchor="middle" fill="#475569" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.2">You retain full asset ownership</text>
+  <text x="159" y="313" text-anchor="middle" fill="#64748b" font-family="Consolas, monospace" font-size="9.5">Zero AirDrop, email, or exports</text>
+
+  <rect x="32" y="348" width="254" height="152" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <text x="159" y="374" text-anchor="middle" fill="#991b1b" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="700">BLOCKED: Library Deletion</text>
+  <line x1="50" y1="386" x2="268" y2="386" stroke="#fecaca" stroke-width="1"/>
+  <text x="159" y="408" text-anchor="middle" fill="#b91c1c" font-family="Consolas, monospace" font-size="10.2" font-weight="700">asset.delete NEVER granted</text>
+  <text x="159" y="432" text-anchor="middle" fill="#991b1b" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.2">Agent cannot delete originals from</text>
+  <text x="159" y="449" text-anchor="middle" fill="#991b1b" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.2">your personal Immich photo library</text>
+  <text x="159" y="478" text-anchor="middle" fill="#b91c1c" font-family="Consolas, monospace" font-size="9.6">Max blast radius = album unlink</text>
+
+  <!-- Zone 2: IMMICH SERVER -->
+  <rect x="354" y="68" width="332" height="446" rx="10" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="368" y="90" fill="#0369a1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.4">IMMICH SERVER (photos.example.com · v3+ API)</text>
+
+  <rect x="368" y="106" width="304" height="106" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" filter="url(#card-shadow)"/>
+  <text x="520" y="128" text-anchor="middle" fill="#92400e" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Non-Admin Agent + Scoped API Key</text>
+  <text x="520" y="148" text-anchor="middle" fill="#b45309" font-family="Consolas, monospace" font-size="9.8" font-weight="600">Account: agent@example.com (non-admin)</text>
+  <text x="520" y="166" text-anchor="middle" fill="#15803d" font-family="Consolas, monospace" font-size="9.6">album.* · albumAsset.create / delete</text>
+  <text x="520" y="183" text-anchor="middle" fill="#0369a1" font-family="Consolas, monospace" font-size="9.6">asset.read · asset.view · asset.download</text>
+  <text x="520" y="200" text-anchor="middle" fill="#dc2626" font-family="Consolas, monospace" font-size="9.6" font-weight="700">asset.delete UNCHECKED · NO admin.*</text>
+
+  <rect x="368" y="222" width="304" height="76" rx="7" fill="#ffffff" stroke="#0284c7" stroke-width="1.4" filter="url(#card-shadow)"/>
+  <text x="520" y="245" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Agent INBOX Album (Staging Queue)</text>
+  <text x="520" y="266" text-anchor="middle" fill="#0369a1" font-family="Consolas, monospace" font-size="9.8" font-weight="600">Owner: agent@example.com</text>
+  <text x="520" y="284" text-anchor="middle" fill="#475569" font-family="Consolas, monospace" font-size="9.6">Editor: you@example.com (allows clean unlink)</text>
+
+  <rect x="368" y="308" width="304" height="92" rx="7" fill="#ffffff" stroke="#16a34a" stroke-width="1.4" filter="url(#card-shadow)"/>
+  <text x="520" y="331" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Per-Project Shared Albums</text>
+  <text x="520" y="352" text-anchor="middle" fill="#15803d" font-family="Consolas, monospace" font-size="9.8" font-weight="600">Project - Bike Repair · Project - Home Reno</text>
+  <text x="520" y="371" text-anchor="middle" fill="#475569" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Auto-created &amp; shared with you as Editor</text>
+  <text x="520" y="388" text-anchor="middle" fill="#0369a1" font-family="Consolas, monospace" font-size="9.6">Sorted archive + stable web URLs</text>
+
+  <rect x="368" y="410" width="304" height="90" rx="7" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4" filter="url(#card-shadow)"/>
+  <text x="520" y="432" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Immich v3+ REST Endpoints</text>
+  <text x="520" y="452" text-anchor="middle" fill="#0369a1" font-family="Consolas, monospace" font-size="9.6">POST /search/metadata (v3+ album listing)</text>
+  <text x="520" y="469" text-anchor="middle" fill="#15803d" font-family="Consolas, monospace" font-size="9.6">GET /assets/{id}/thumbnail?size=preview</text>
+  <text x="520" y="486" text-anchor="middle" fill="#b45309" font-family="Consolas, monospace" font-size="9.6">PUT / DELETE /albums/{id}/assets (sort/unlink)</text>
+
+  <!-- Zone 3: LOCAL AI AGENT WORKSPACE -->
+  <rect x="742" y="68" width="258" height="446" rx="10" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="756" y="90" fill="#15803d" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.4">AI AGENT WORKSPACE (SKILL.md + CLI)</text>
+
+  <rect x="754" y="106" width="234" height="80" rx="7" fill="#ffffff" stroke="#0284c7" stroke-width="1.4" filter="url(#card-shadow)"/>
+  <text x="871" y="129" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">SKILL.md (Lazy-Loaded)</text>
+  <text x="871" y="150" text-anchor="middle" fill="#0369a1" font-family="Consolas, monospace" font-size="9.8" font-weight="600">name: immich-inbox</text>
+  <text x="871" y="170" text-anchor="middle" fill="#475569" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Zero idle context token tax vs MCP</text>
+
+  <rect x="754" y="200" width="234" height="102" rx="7" fill="#ffffff" stroke="#16a34a" stroke-width="1.4" filter="url(#card-shadow)"/>
+  <text x="871" y="223" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">scripts/immich_inbox.py</text>
+  <text x="871" y="244" text-anchor="middle" fill="#15803d" font-family="Consolas, monospace" font-size="9.8" font-weight="600">Stdlib Python 3.9+ (zero deps)</text>
+  <text x="871" y="264" text-anchor="middle" fill="#475569" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Auto-loads local .env credentials</text>
+  <text x="871" y="284" text-anchor="middle" fill="#0369a1" font-family="Consolas, monospace" font-size="9.6">6-thread preview fetch in ~400 ms</text>
+
+  <rect x="754" y="316" width="234" height="88" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.4" filter="url(#card-shadow)"/>
+  <text x="871" y="338" text-anchor="middle" fill="#92400e" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Local Scratch Previews</text>
+  <text x="871" y="357" text-anchor="middle" fill="#b45309" font-family="Consolas, monospace" font-size="9.8" font-weight="600">preview JPEG (~300 KB)</text>
+  <text x="871" y="376" text-anchor="middle" fill="#475569" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Agent native vision inspection</text>
+  <text x="871" y="393" text-anchor="middle" fill="#64748b" font-family="Consolas, monospace" font-size="9.4">No multi-MB RAW/JPEG repo bloat</text>
+
+  <rect x="754" y="418" width="234" height="82" rx="7" fill="#ffffff" stroke="#0284c7" stroke-width="1.4" filter="url(#card-shadow)"/>
+  <text x="871" y="441" text-anchor="middle" fill="#0f172a" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700">Project Docs (README / Notes)</text>
+  <text x="871" y="463" text-anchor="middle" fill="#0369a1" font-family="Consolas, monospace" font-size="9.5">photos.example.com/photos/&lt;id&gt;</text>
+  <text x="871" y="483" text-anchor="middle" fill="#475569" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10">Embeds preview + direct web link</text>
+
+  <!-- Arrows: Left <-> Center (Zero crossings) -->
+  <line x1="286" y1="160" x2="365" y2="246" stroke="#0284c7" stroke-width="2.1" marker-end="url(#arr-blue)"/>
+  <line x1="286" y1="282" x2="365" y2="345" stroke="#0284c7" stroke-width="2.1" marker-end="url(#arr-blue)"/>
+  <line x1="368" y1="455" x2="289" y2="425" stroke="#dc2626" stroke-width="2.1" stroke-dasharray="6,4" marker-end="url(#arr-red)"/>
+  <!-- Small red X shield badge on blocked line -->
+  <circle cx="328" cy="440" r="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <path d="M 324.5 436.5 L 331.5 443.5 M 331.5 436.5 L 324.5 443.5" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Arrows: Center <-> Right (Zero crossings) -->
+  <!-- 1. CLI -> Scoped API Key (API auth & metadata search) -->
+  <line x1="754" y1="222" x2="675" y2="162" stroke="#0284c7" stroke-width="2.1" marker-end="url(#arr-blue)"/>
+  <!-- 2. CLI -> Agent INBOX (Amber unlink-only cleanup) -->
+  <line x1="754" y1="260" x2="675" y2="246" stroke="#d97706" stroke-width="2.1" marker-end="url(#arr-amber)"/>
+  <!-- 3. Agent INBOX -> Local Scratch Previews (6-thread parallel preview fetch) -->
+  <line x1="672" y1="280" x2="751" y2="344" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <!-- 4. Local Scratch Previews / CLI -> Per-Project Shared Albums (sort) -->
+  <line x1="754" y1="382" x2="675" y2="346" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arr-green)"/>
+  <!-- 5. Per-Project Shared Albums -> Project Docs (stable web URLs) -->
+  <line x1="672" y1="384" x2="751" y2="454" stroke="#0284c7" stroke-width="2.1" marker-end="url(#arr-blue)"/>
+
+  <!-- Internal Right-Zone flow arrows -->
+  <line x1="871" y1="186" x2="871" y2="197" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+  <line x1="871" y1="302" x2="871" y2="313" stroke="#16a34a" stroke-width="1.8" marker-end="url(#arr-green)"/>
+  <line x1="871" y1="404" x2="871" y2="415" stroke="#0284c7" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+
+  <!-- Legend Footer -->
+  <circle cx="28" cy="538" r="4.5" fill="#0284c7"/>
+  <text x="39" y="542" fill="#334155" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600">Capture &amp; API Reads / Web Links</text>
+  <circle cx="238" cy="538" r="4.5" fill="#16a34a"/>
+  <text x="249" y="542" fill="#334155" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600">Parallel Preview (~400 ms) &amp; Sort</text>
+  <circle cx="468" cy="538" r="4.5" fill="#d97706"/>
+  <text x="479" y="542" fill="#334155" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600">Unlink Only (DELETE /albums/{id}/assets)</text>
+  <circle cx="742" cy="538" r="4.5" fill="#dc2626"/>
+  <text x="753" y="542" fill="#334155" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10.5" font-weight="600">Blocked (asset.delete NEVER granted)</text>
+</svg>
