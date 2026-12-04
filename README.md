@@ -157,6 +157,20 @@ The skill triggers automatically when you ask your agent to *"check my Immich in
 
 ---
 
+## Looking for a more complete option?
+
+`immich-agent-inbox` is intentionally minimal: it only covers an isolated `Agent INBOX` staging album and per-project sorting. If you want full-library semantic search, duplicate cleanup, face/people management, or broad Immich administration from an AI client, check out these open-source MCP and CLI projects instead:
+
+- [**`drolosoft/immich-photo-manager`**](https://github.com/drolosoft/immich-photo-manager): MCP server and Claude Code plugin for full-library curation (CLIP and OCR search, duplicate detection, geographic albums, and metadata cleanup).
+- [**`barryw/ImmichMCP`**](https://github.com/barryw/ImmichMCP): MCP server for general Immich library search and photo management from MCP-compatible clients.
+- [**`lidless-labs/immichctrl`**](https://github.com/lidless-labs/immichctrl): CLI and MCP adapter offering a typed control surface for search, albums, tags, and duplicate handling (with writes disabled by default).
+- [**`JoeRu/mcp4immich`**](https://github.com/JoeRu/mcp4immich): Python MCP server that generates tools dynamically from your Immich server's OpenAPI specification.
+- [**`mattmaas/immich-mcp`**](https://github.com/mattmaas/immich-mcp): MCP server focused on bidirectional photo management (pulling images into LLM context and writing metadata back).
+
+> **Note:** I have not tried any of these projects myself, so check their setup and permission requirements before giving them access to your main photo library.
+
+---
+
 ## License and support
 
 - **Open source with attribution:** Both the Python CLI (`scripts/immich_inbox.py`) and the agent skill (`SKILL.md`, documentation, and diagrams) are open source under the [**MIT License**](LICENSE) © 2026 [Madderose](https://github.com/Madderose). You are free to use, modify, and redistribute both the code and the skill as long as you retain the copyright and license notice.
